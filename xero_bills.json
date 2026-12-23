@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-23T16:12:26.494193+11:00",
-  "as_of_utc": "2026-12-23T05:12:26.494223+00:00",
+  "as_of": "2026-12-23T16:13:36.444832+11:00",
+  "as_of_utc": "2026-12-23T05:13:36.444864+00:00",
   "count_submitted": 5,
   "count_draft": 0,
-  "count_new_submitted": 1,
+  "count_new_submitted": 0,
   "count_new_draft": 0,
   "baseline_run": false,
   "coding_down": false,
   "coding_down_reason": null,
-  "coding_failures": 1,
-  "summary_line": "1 bill could not be coded automatically and needs a look. Overnight 1 bill moved to awaiting approval. That leaves 5 bills awaiting approval in Xero.",
+  "coding_failures": 0,
+  "summary_line": "Nothing new overnight. That leaves 5 bills awaiting approval in Xero.",
   "draft_bills": [],
   "submitted_bills": [
     {
@@ -28,7 +28,7 @@
       "contact": "AG Warehouse",
       "total": 9699.31,
       "status": "SUBMITTED",
-      "is_new": true
+      "is_new": false
     },
     {
       "contact": "Lisony Holdings Pty Ltd",
