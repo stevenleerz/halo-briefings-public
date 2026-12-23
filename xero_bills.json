@@ -1,19 +1,13 @@
 {
-  "as_of": "2026-12-23T15:28:59.993384+11:00",
-  "as_of_utc": "2026-12-23T04:28:59.993446+00:00",
-  "count_submitted": 9,
-  "count_draft": 2,
-  "count_new_submitted": 0,
+  "as_of": "2026-12-23T15:46:29.428725+11:00",
+  "as_of_utc": "2026-12-23T04:46:29.428764+00:00",
+  "count_submitted": 14,
+  "count_draft": 1,
+  "count_new_submitted": 5,
   "count_new_draft": 0,
-  "baseline_run": true,
-  "summary_line": "There are 9 awaiting approval in Xero and 2 in draft.",
+  "baseline_run": false,
+  "summary_line": "Overnight 5 bills moved to awaiting approval. That leaves 14 awaiting approval in Xero and 1 in draft.",
   "draft_bills": [
-    {
-      "contact": "AGnVET",
-      "total": 69.0,
-      "status": "DRAFT",
-      "is_new": false
-    },
     {
       "contact": "AG Warehouse",
       "total": 9699.31,
@@ -29,22 +23,52 @@
       "is_new": false
     },
     {
+      "contact": "The Tyre Factory",
+      "total": 55.0,
+      "status": "SUBMITTED",
+      "is_new": true
+    },
+    {
       "contact": "Dwyer Legal",
       "total": 2392961.29,
       "status": "SUBMITTED",
       "is_new": false
     },
     {
-      "contact": "Dwyer Legal",
-      "total": 6270.0,
+      "contact": "Anthropic",
+      "total": 15.0,
       "status": "SUBMITTED",
-      "is_new": false
+      "is_new": true
+    },
+    {
+      "contact": "Anthropic",
+      "total": 15.0,
+      "status": "SUBMITTED",
+      "is_new": true
     },
     {
       "contact": "Dwyer Legal",
       "total": 6270.0,
       "status": "SUBMITTED",
       "is_new": false
+    },
+    {
+      "contact": "AGnVET",
+      "total": 69.0,
+      "status": "SUBMITTED",
+      "is_new": true
+    },
+    {
+      "contact": "Dwyer Legal",
+      "total": 6270.0,
+      "status": "SUBMITTED",
+      "is_new": false
+    },
+    {
+      "contact": "Brooke Haberfield",
+      "total": 237.71,
+      "status": "SUBMITTED",
+      "is_new": true
     },
     {
       "contact": "Lisony Holdings Pty Ltd",
