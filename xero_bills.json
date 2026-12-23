@@ -1,46 +1,80 @@
 {
-  "as_of": "2026-11-25T16:02:14.850006+11:00",
-  "as_of_utc": "2026-11-25T05:02:14.850043+00:00",
-  "count_submitted": 6,
-  "count_draft": 1,
-  "summary_line": "6 bills awaiting approval in Xero, plus 1 in draft.",
+  "as_of": "2026-12-23T15:28:59.993384+11:00",
+  "as_of_utc": "2026-12-23T04:28:59.993446+00:00",
+  "count_submitted": 9,
+  "count_draft": 2,
+  "count_new_submitted": 0,
+  "count_new_draft": 0,
+  "baseline_run": true,
+  "summary_line": "There are 9 awaiting approval in Xero and 2 in draft.",
   "draft_bills": [
     {
-      "contact": "Matthews Petroleum",
-      "total": 11725.25,
-      "status": "DRAFT"
+      "contact": "AGnVET",
+      "total": 69.0,
+      "status": "DRAFT",
+      "is_new": false
+    },
+    {
+      "contact": "AG Warehouse",
+      "total": 9699.31,
+      "status": "DRAFT",
+      "is_new": false
     }
   ],
   "submitted_bills": [
     {
-      "contact": "Brooke Haberfield",
-      "total": 493.46,
-      "status": "SUBMITTED"
+      "contact": "Dwyer Legal",
+      "total": 2392961.29,
+      "status": "SUBMITTED",
+      "is_new": false
     },
     {
-      "contact": "Totally Workwear Warrnambool",
-      "total": 142.51,
-      "status": "SUBMITTED"
+      "contact": "Dwyer Legal",
+      "total": 2392961.29,
+      "status": "SUBMITTED",
+      "is_new": false
     },
     {
-      "contact": "AGnVET",
-      "total": 356.25,
-      "status": "SUBMITTED"
+      "contact": "Dwyer Legal",
+      "total": 6270.0,
+      "status": "SUBMITTED",
+      "is_new": false
     },
     {
-      "contact": "Alinta Energy",
-      "total": 775.0,
-      "status": "SUBMITTED"
+      "contact": "Dwyer Legal",
+      "total": 6270.0,
+      "status": "SUBMITTED",
+      "is_new": false
     },
     {
-      "contact": "Colin Neal",
-      "total": 46668.82,
-      "status": "SUBMITTED"
+      "contact": "Lisony Holdings Pty Ltd",
+      "total": 135300.0,
+      "status": "SUBMITTED",
+      "is_new": false
     },
     {
-      "contact": "Colin Neal",
-      "total": 12898.6,
-      "status": "SUBMITTED"
+      "contact": "Debenham Australia Pty Ltd",
+      "total": 6568.41,
+      "status": "SUBMITTED",
+      "is_new": false
+    },
+    {
+      "contact": "Debenham Australia Pty Ltd",
+      "total": 11118.36,
+      "status": "SUBMITTED",
+      "is_new": false
+    },
+    {
+      "contact": "Matthews Petroleum",
+      "total": 10712.81,
+      "status": "SUBMITTED",
+      "is_new": false
+    },
+    {
+      "contact": "Dwyer Legal",
+      "total": 7194.64,
+      "status": "SUBMITTED",
+      "is_new": false
     }
   ]
 }
